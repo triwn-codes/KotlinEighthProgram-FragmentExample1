@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="book_descriptions">
+
+        <item>
+            How to use Android Studio 3 and basic Android programming.
+        </item>
+
+        <item>
+            Learn Android Programming with Kotlin.
+        </item>
+
+        <item>
+            Minimum Android Programming book.
+        </item>
+
+    </string-array>
+
+</resources>
